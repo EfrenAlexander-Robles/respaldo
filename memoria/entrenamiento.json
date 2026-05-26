@@ -1,0 +1,20 @@
+[
+  {
+    "frase": "abre el navegador",
+    "intencion": "abrir_aplicacion",
+    "respuesta": "Abriendo navegador...",
+    "accion": "chrome"  
+  },
+  {
+    "frase": "cómo estás",
+    "intencion": "estado_asistente",
+    "respuesta": "Estoy funcionando correctamente, gracias por preguntar.",
+    "accion": ""
+  },
+  {
+    "frase": "reinicia el sistema",
+    "intencion": "reiniciar_sistema",
+    "respuesta": "Reiniciando el sistema...",
+    "accion": "shutdown /r /t 0"
+  }
+]

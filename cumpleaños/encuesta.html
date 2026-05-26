@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta de invitados</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body data-page="survey">
+    <main class="survey-card">
+        <div class="survey-header">
+            <span>Lista de invitados</span>
+            <h1>Confirma tu asistencia</h1>
+        </div>
+        <form id="survey-form" class="survey-form">
+            <label>
+                Nombre completo
+                <input type="text" id="name" placeholder="Ej. María Pérez" required>
+            </label>
+            <label>
+                Email
+                <input type="email" id="email" placeholder="Ej. maria@mail.com" required>
+            </label>
+            <label>
+                Teléfono
+                <input type="tel" id="phone" placeholder="Ej. +34 600 123 456">
+            </label>
+            <label>
+                ¿Vendrá?
+                <select id="attendance">
+                    <option value="Sí">Sí</option>
+                    <option value="No">No</option>
+                </select>
+            </label>
+            <label>
+                Comentarios
+                <textarea id="comments" rows="3" placeholder="Notas adicionales"></textarea>
+            </label>
+            <button type="submit">Guardar invitado</button>
+        </form>
+        <div id="result" class="result"></div>
+        <p class="return-link"><a href="index.html">← Volver a la invitación</a></p>
+    </main>
+    <script type="module" src="main.js"></script>
+</body>
+</html>

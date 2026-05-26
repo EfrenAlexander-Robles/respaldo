@@ -1,0 +1,241 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: radial-gradient(circle at top left, rgba(255, 214, 222, 0.35), transparent 25%),
+                linear-gradient(180deg, #f2e2d1 0%, #f7ece1 45%, #e8d7c7 100%);
+    color: #4a2b25;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 40%),
+                      linear-gradient(90deg, rgba(128, 72, 47, 0.08), transparent 20%, transparent 80%, rgba(128, 72, 47, 0.08));
+    pointer-events: none;
+}
+
+main {
+    position: relative;
+    width: min(100%, 680px);
+    padding: 32px;
+    background: linear-gradient(180deg, #f7ede3 0%, #f0dfc8 100%);
+    border: 1px solid #d1b39c;
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(54, 31, 24, 0.18);
+    overflow: hidden;
+}
+
+main::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(circle at top right, rgba(255, 255, 255, 0.5), transparent 22%),
+                      linear-gradient(135deg, transparent 45%, rgba(255, 255, 255, 0.18));
+}
+
+.invite-card,
+.survey-card {
+    position: relative;
+}
+
+.banner {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.banner span {
+    display: block;
+    font-size: 0.95rem;
+    letter-spacing: 0.18em;
+    color: #8c4b60;
+    text-transform: uppercase;
+}
+
+.banner h1 {
+    margin: 8px auto 0;
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    line-height: 0.92;
+    color: #b7375c;
+    text-shadow: 1px 1px 0 rgba(255,255,255,0.65);
+}
+
+.hero-text {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.subtitle {
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+    color: #7a4a61;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+}
+
+.hero-text h2,
+.survey-header h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(2.5rem, 4vw, 3.8rem);
+    margin: 0;
+    color: #a53a63;
+}
+
+.details {
+    display: grid;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.detail-item {
+    display: grid;
+    gap: 6px;
+    padding: 16px 18px;
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px dashed #d1998a;
+    border-radius: 18px;
+}
+
+.detail-item .label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #7b4c5d;
+}
+
+.detail-item strong {
+    font-size: 1.05rem;
+    color: #5d2f32;
+}
+
+.extra,
+.survey-header span,
+.return-link {
+    display: block;
+    text-align: center;
+    color: #7a4a61;
+}
+
+.extra {
+    margin-bottom: 26px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+button,
+input,
+select,
+textarea {
+    width: 100%;
+    border-radius: 16px;
+    border: 1px solid #d4b2a3;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+button {
+    background: linear-gradient(145deg, #d64e7a, #c63c67);
+    color: #fff;
+    padding: 16px 18px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px rgba(198, 60, 103, 0.25);
+}
+
+input,
+select,
+textarea {
+    padding: 14px 16px;
+    background: rgba(255,255,255,0.92);
+    color: #4b2f32;
+    margin-top: 8px;
+}
+
+label {
+    display: block;
+    margin-bottom: 18px;
+    color: #6a3d4a;
+    font-weight: 600;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid rgba(183, 55, 99, 0.3);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 96px;
+}
+
+.result {
+    margin-top: 18px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.9);
+    color: #5d2f32;
+    border: 1px solid #eec9c4;
+}
+
+.result.error {
+    background: #fde6e6;
+    color: #a43030;
+    border-color: #fab2b2;
+}
+
+.survey-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.survey-header {
+    text-align: center;
+}
+
+.survey-header span {
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #8c4b60;
+    margin-bottom: 10px;
+}
+
+.survey-form {
+    display: grid;
+    gap: 16px;
+}
+
+.return-link {
+    margin-top: 12px;
+}
+
+.return-link a {
+    color: #a33c65;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.return-link a:hover {
+    text-decoration: underline;
+}
+

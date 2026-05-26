@@ -1,0 +1,54 @@
+hola, ¿cómo estás?
+estoy bien, gracias por preguntar.
+¿qué planes tienes para hoy?
+quiero aprender a programar una inteligencia artificial.
+eso suena interesante, ¿pero para que la necesitas?
+es un proyecto para saber de que soy capaz 
+
+El chip cuántico Majorana1 de Microsoft está basado en qubits topológicos.
+La inteligencia artificial debe controlar un brazo mecánico con alta precisión.
+Los sistemas cuánticos usan principios de superposición y entrelazamiento.
+El objetivo de esta IA es replicar el comportamiento de un chip cuántico.
+Para lograrlo, debe entrenarse con textos relacionados a física cuántica y robótica.
+El brazo mecánico debe responder a comandos lógicos emitidos por la IA.
+Una IA multifuncional puede adaptarse a diferentes tareas del entorno físico.
+Los qubits permiten operaciones que no son posibles en computadoras clásicas.
+El control motor del brazo se logra mediante señales eléctricas precisas.
+
+vaya eso si es determinacion
+¿lo se es sorprendente verdad?
+demasiado, ¿que comandos vas a usar?
+solo algunos como:  enciende el brazo
+apaga el brazo
+sube el brazo
+baja el brazo
+gira la pinza a la izquierda
+gira la pinza a la derecha
+abre la pinza
+cierra la pinza
+mueve el brazo hacia adelante
+mueve el brazo hacia atrás
+detén el brazo
+el brazo se mueve lentamente
+el brazo se mueve rápidamente
+detén todos los motores
+activa el motor número uno
+desactiva el motor número dos
+haz un giro de 90 grados
+mantén la posición actual
+sujeta el objeto con cuidado
+libera el objeto
+espera tres segundos
+repite el movimiento anterior
+el brazo está en la posición inicial
+el brazo ha alcanzado el límite
+el sensor ha detectado un obstáculo
+la cámara está activa
+el sistema está listo
+el sistema está apagado
+ejecuta el comando de calibración
+corrige el ángulo del brazo
+ajusta la fuerza de agarre
+establece velocidad en nivel medio
+configura modo automático
+cambia a modo manual
